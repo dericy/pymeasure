@@ -58,15 +58,23 @@ class Counter(Channel):
         validator=strict_range,
         values=[1, 9e11],
     )
-    discriminator_slope = Channel.control("DS {ch}", "DS {ch} %s", """Control the discriminator slope for {ch} to be rising edge or falling edge""",
-                                         validator=strict_discrete_set,
-                                         map_values=True,
-                                         values = ["rise", "fall"])
-    
-    discriminator_mode = Channel.control("DM {ch}", "DS {ch} %s", """Control the discriminator mode for channel {ch} to be one of fixed or scan""",
-                                         validator=strict_discrete_set,
-                                         map_values=True,
-                                         values = ["fixed", "scan"])
+    discriminator_slope = Channel.control(
+        "DS {ch}",
+        "DS {ch} %s",
+        """Control the discriminator slope for {ch} to be rising edge or falling edge""",
+        validator=strict_discrete_set,
+        map_values=True,
+        values=["rise", "fall"],
+    )
+
+    discriminator_mode = Channel.control(
+        "DM {ch}",
+        "DS {ch} %s",
+        """Control the discriminator mode for channel {ch} to be one of fixed or scan""",
+        validator=strict_discrete_set,
+        map_values=True,
+        values=["fixed", "scan"],
+    )
 
 
 class SR400(Instrument):
@@ -135,8 +143,6 @@ class SR400(Instrument):
     scan_position = Instrument.measurement(
         "NN",
         """Measure the current count period number or scan position""",
-        validator=strict_range,
-        values=[1, 2000],
     )
     scan_end_mode = Instrument.setting(
         "NE %d",
@@ -178,7 +184,7 @@ class SR400(Instrument):
         "TL",
         "TL %d",
         """Set the gate trigger level (in Volts) to -2.000<V<2.000""",
-        validator=strict_range
+        validator=strict_range,
         values=[-2, 2],
     )
     sensitivity = Instrument.control(
