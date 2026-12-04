@@ -3,5 +3,6 @@ lakeshore625
 sr400-instrument
 range-parameter-clean
 icechunk_widget
+thorlabs-pm400
 # lakeshore625-with-device
 # private/*
