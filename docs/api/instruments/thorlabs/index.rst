@@ -10,5 +10,6 @@ This section contains specific documentation on the Thorlabs instruments that ar
    :maxdepth: 2
 
    thorlabspm100usb
+   thorlabspm400
    thorlabspro8000
    thorlabsmbxseries
