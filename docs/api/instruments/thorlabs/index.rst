@@ -11,5 +11,6 @@ This section contains specific documentation on the Thorlabs instruments that ar
 
    thorlabsmc2000
    thorlabspm100usb
+   thorlabspm400
    thorlabspro8000
    thorlabsmbxseries
