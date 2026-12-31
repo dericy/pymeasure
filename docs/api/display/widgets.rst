@@ -22,6 +22,10 @@ Widget classes
     :members:
     :show-inheritance:
 
+.. automodule:: pymeasure.display.widgets.icechunk_widget
+    :members:
+    :show-inheritance:
+
 .. automodule:: pymeasure.display.widgets.image_frame
     :members:
     :show-inheritance:
@@ -67,5 +71,9 @@ Widget classes
     :show-inheritance:
 
 .. automodule:: pymeasure.display.widgets.console_widget
+    :members:
+    :show-inheritance:
+
+.. automodule:: pymeasure.display.widgets.zarr_widget
     :members:
     :show-inheritance:
